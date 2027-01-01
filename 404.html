@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · 信号丢失 · 西游（JW）</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#060913">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem('xy-theme-v2');if(t!=='dark'&&t!=='light'){t='dark';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<style>
+  .nf { position: relative; z-index: 1; min-height: 100vh; display: grid; place-items: center; padding: 40px 20px; }
+  .nf-card {
+    position: relative; width: 100%; max-width: 560px; padding: 44px 34px 40px;
+    border: 1px solid var(--line); border-radius: 24px;
+    background: var(--panel-grad); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+    box-shadow: var(--shadow); text-align: center; overflow: hidden;
+  }
+  .nf-card::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(420px circle at 50% 0%, rgba(129, 140, 248, 0.18), transparent 62%);
+  }
+  .nf-card > * { position: relative; }
+  .nf-logo { width: 58px; height: 58px; border-radius: 16px; margin: 0 auto 20px; display: grid; }
+  .nf-kicker { margin: 0 0 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; color: var(--text-3); }
+  .nf-code {
+    font-family: var(--mono); font-weight: 800; font-size: clamp(84px, 17vw, 132px);
+    line-height: 1; letter-spacing: -0.06em;
+    background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 28px rgba(129, 140, 248, 0.35));
+  }
+  .nf-title { margin: 12px 0 10px; font-size: 22px; font-weight: 800; letter-spacing: 0.01em; color: var(--text); }
+  .nf-sub { margin: 0 0 28px; font-size: 14px; line-height: 1.8; color: var(--text-2); }
+  .nf-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 26px; border-radius: 999px;
+    background: var(--grad); color: #fff;
+    font-size: 13.5px; font-weight: 700; letter-spacing: 0.03em; text-decoration: none;
+    box-shadow: 0 14px 34px -12px rgba(99, 102, 241, 0.75);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .nf-btn:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -12px rgba(99, 102, 241, 0.95); }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <span class="orb orb-a"></span>
+  <span class="orb orb-b"></span>
+  <span class="orb orb-c"></span>
+  <i class="bg-grid"></i>
+  <i class="bg-noise"></i>
+</div>
+<main class="nf">
+  <div class="nf-card">
+    <span class="logo-mark nf-logo" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M10 13h28" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><path d="M12.5 20.5h23V35h-23z" stroke="#fff" stroke-width="3.6" stroke-linejoin="round"/><path d="M18.8 20.5l-1.2 9.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M28.6 20.5v8.2c0 1.7 1.3 2.6 2.8 2.6h1.2" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <p class="nf-kicker">// SIGNAL LOST · 404</p>
+    <div class="nf-code">404</div>
+    <h1 class="nf-title">这个频段没有信号</h1>
+    <p class="nf-sub">你访问的地址可能已经搬家，或者从来就不存在。<br>回到目录，重新挑一个入口吧。</p>
+    <a class="nf-btn" href="./">← 返回导航首页</a>
+  </div>
+</main>
+</body>
+</html>
